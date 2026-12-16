@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - Tools Catalog & Live Search
+   I love tools - Tools Catalog & Live Search
    ========================================================================== */
 (function () {
   'use strict';

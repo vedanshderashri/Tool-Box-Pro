@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - Core Utilities & Navigation
+   I love tools - Core Utilities & Navigation
    ========================================================================== */
 (function () {
   'use strict';

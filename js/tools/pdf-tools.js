@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - PDF Tools (6 Tools)
+   I love tools - PDF Tools (6 Tools)
    All processing happens locally in the browser using pdf-lib & pdf.js.
    ========================================================================== */
 (function () {

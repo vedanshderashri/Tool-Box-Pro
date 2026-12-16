@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - Mathematics, Physics & Chemistry Tools (6 Tools)
+   I love tools - Mathematics, Physics & Chemistry Tools (6 Tools)
    ========================================================================== */
 (function () {
   'use strict';

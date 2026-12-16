@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - Theme Manager (Light / Dark Mode)
+   I love tools - Theme Manager (Light / Dark Mode)
    Uses localStorage only for non-sensitive theme preference.
    ========================================================================== */
 (function () {

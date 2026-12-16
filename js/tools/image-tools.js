@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - Image Tools (4 Tools)
+   I love tools - Image Tools (4 Tools)
    All processing happens locally in the browser via Canvas & FileReader.
    ========================================================================== */
 (function () {

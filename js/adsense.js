@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ToolBoxPro - Google AdSense Integration Point
+   I love tools - Google AdSense Integration Point
    ==========================================================================
    IMPORTANT:
    1. Keep advertisement placeholders empty until your Google AdSense account
