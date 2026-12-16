@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <rect width="800" height="320" rx="16" fill="#000000"/>
+  <circle cx="160" cy="160" r="64" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.25"/>
+  <circle cx="640" cy="160" r="90" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+  <path d="M400 105c-30 0-55 25-55 55s25 55 55 55 55-25 55-55-25-55-55-55zm0 20c19 0 35 16 35 35s-16 35-35 35-35-16-35-35 16-35 35-35z" fill="#ffffff" opacity="0.9"/>
+  <text x="400" y="265" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" letter-spacing="2">I LOVE TOOLS · AI &amp; TECH GUIDES</text>
+</svg>
