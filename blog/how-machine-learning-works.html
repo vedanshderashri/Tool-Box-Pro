@@ -37,7 +37,7 @@
   <main id="main-content">
     <section class="page-header">
       <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / <span>Machine Learning</span></nav>
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / <span>How Does Machine Learning Work? Explained Simply</span></nav>
         <h1>How Does Machine Learning Work? Explained Simply</h1>
         <p>2027 Edition · AI &amp; Technology Guide</p>
       </div>
@@ -45,12 +45,26 @@
 
     <article class="container prose">
       <img src="../assets/images/ai-blog-banner.svg" alt="How Does Machine Learning Work? Explained Simply illustration" loading="lazy" style="width:100%; border-radius:12px; margin-bottom:24px;">
+      <h2>How Does Machine Learning Work? Explained Simply</h2>
       <h2>Teaching computers through examples</h2>
-      <p>Instead of writing a separate rule for every possible example, developers train a computer model on data so it can learn patterns and use them on new cases.</p>
+      <p>Imagine showing a child hundreds of pictures of cats and dogs. Over time, the child notices patterns: ears, faces, body shapes, and other clues. Machine learning uses a mathematical version of this idea. Instead of writing a separate rule for every possible example, developers train a computer model on data so it can learn patterns and use them on new cases. Understanding how machine learning works makes many modern technologies—from recommendations to fraud detection—less mysterious.</p>
+      <h3>What is a machine-learning model?</h3>
+      <p>A machine-learning model is a mathematical system that maps inputs to outputs. The input might be a photograph, a sentence, a customer transaction, or a collection of measurements. The output might be a category, a prediction, a score, or generated content. During training, the model adjusts internal parameters to perform better on a defined objective.A model does not automatically know what matters. People choose the task, collect and prepare data, select an approach, define how success is measured, and decide whether the results are good enough for real use.</p>
+      <h2>The basic training process</h2>
+      <p>A typical project begins by defining a problem. For example, a retailer may want to forecast how many umbrellas it should stock next month. The team gathers relevant historical data, checks for errors, and prepares useful features such as season, location, past sales, and weather patterns.The data is then used to train a model. A separate validation set helps the team compare approaches and tune settings. Finally, the model is tested on data it has not seen during training. This matters because a system that memorizes its examples may perform poorly in the real world. Once deployed, its performance should be monitored because data patterns can change over time.</p>
       <h2>Three common learning approaches</h2>
-      <ul><li><strong>Supervised learning:</strong> Uses labelled examples (e.g., spam vs. not spam).</li><li><strong>Unsupervised learning:</strong> Finds groups or patterns in unlabelled data.</li><li><strong>Reinforcement learning:</strong> Learns through rewards and penalties.</li></ul>
+      <p>Supervised learning uses examples that include the correct answer, such as emails labelled as spam or not spam. The model learns to predict the label for new examples. It is used for classification and prediction tasks.Unsupervised learning works with data that has no supplied answer labels. It can help discover groups, unusual patterns, or simpler representations. For example, a business might group customers by purchasing behavior without deciding the groups in advance.Reinforcement learning involves an agent taking actions in an environment and receiving rewards or penalties. Through repeated attempts, it learns a strategy that aims to maximize reward. It is used in research areas such as robotics, simulation, and game-playing systems.</p>
+      <h2>Algorithms, accuracy, and common problems</h2>
+      <p>Different tasks call for different algorithms. Decision trees make choices through a sequence of conditions. Linear models estimate relationships between variables. Neural networks can learn complex patterns and are widely used in deep learning. No algorithm is best for every problem.Accuracy alone can be misleading. In fraud detection, for instance, fraudulent transactions may be rare. A model that labels every transaction as legitimate could appear highly accurate while failing at its real purpose. Teams therefore evaluate measures such as precision, recall, error rates, and the cost of mistakes. They should also check for biased data, privacy risks, and performance differences across groups.</p>
+      <h2>Where machine learning appears in daily life</h2>
+      <p>Recommendation systems suggest videos or products. Maps estimate travel times. Banks identify unusual transactions. Phones use machine learning for speech recognition and image processing. Factories may use sensor data to anticipate equipment problems. These applications can be useful, but their predictions are not guarantees.The most important lesson is that machine learning is a process, not a magic button. Good results require a clear problem, representative data, careful evaluation, and ongoing monitoring. Once you understand those steps, you can better judge when machine learning is appropriate—and when a simpler rule-based solution would be more reliable.</p>
       <h2>Frequently asked questions</h2>
-      <p><strong>Is machine learning the same as AI?</strong> Machine learning is a major branch of AI, but AI also includes rule-based systems.</p>
+      <h3>Does machine learning need lots of data?</h3>
+      <p>Many methods benefit from large datasets, but the amount required depends on the task, model, data quality, and available prior knowledge.</p>
+      <h3>Is machine learning the same as AI?</h3>
+      <p>Machine learning is a major branch of AI, but AI also includes rule-based systems and other approaches.</p>
+      <h3>Can machine-learning models be wrong?</h3>
+      <p>Yes. They can fail when data is poor, conditions change, or the model is used outside the setting for which it was evaluated.</p>
     </article>
   </main>
 
