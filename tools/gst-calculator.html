@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GST Calculator – Free Online Tool | ToolBoxPro</title>
+  <meta name="description" content="Free Indian GST Calculator supporting 5%, 12%, 18%, and 28% rates with inclusive/exclusive modes and CGST/SGST or IGST.">
+  <link rel="canonical" href="https://example.com/tools/gst-calculator.html">
+  <meta property="og:title" content="GST Calculator | ToolBoxPro">
+  <meta property="og:description" content="Free Indian GST Calculator supporting 5%, 12%, 18%, and 28% rates with inclusive/exclusive modes and CGST/SGST or IGST.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body data-tool="gst-calculator">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">TB</span><span>ToolBoxPro</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools.html" class="active">All Tools</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> / <a href="../tools.html">Tools</a> / <span>GST Calculator</span>
+        </nav>
+        <h1>GST Calculator</h1>
+        <p>Calculate Indian GST (5%, 12%, 18%, 28%) for inclusive or exclusive amounts.</p>
+      </div>
+    </section>
+
+    <div class="container tool-layout">
+      <div class="tool-main">
+        <div class="tool-workspace">
+          <div class="form-row">
+      <div class="form-group"><label for="gstAmount" class="form-label">Amount (₹)</label><input type="number" id="gstAmount" class="form-control" placeholder="1000" min="0" step="0.01"></div>
+      <div class="form-group"><label for="gstRate" class="form-label">GST Rate</label><select id="gstRate" class="form-control"><option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option></select></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label for="gstMode" class="form-label">Calculation Type</label><select id="gstMode" class="form-control"><option value="exclusive">GST Exclusive (Add GST)</option><option value="inclusive">GST Inclusive (Remove GST)</option></select></div>
+      <div class="form-group"><label for="gstSupply" class="form-label">Supply Type</label><select id="gstSupply" class="form-control"><option value="intra">Intra-State (CGST + SGST)</option><option value="inter">Inter-State (IGST)</option></select></div>
+    </div>
+    <button id="gstCalcBtn" class="btn btn-primary" type="button">Calculate GST</button>
+    <div class="stats-grid">
+      <div class="stat-box"><div id="gstBase" class="stat-value">—</div><div class="stat-label">Base Amount</div></div>
+      <div class="stat-box"><div id="gstTax" class="stat-value">—</div><div class="stat-label">Total GST</div></div>
+      <div class="stat-box"><div id="gstTotal" class="stat-value">—</div><div class="stat-label">Total Amount</div></div>
+    </div>
+    <div class="result-box"><strong id="gstSplitLabel">Tax Breakdown:</strong> <span id="gstSplitVal">—</span></div>
+          <div id="toolAlert" class="alert" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- Below Tool Ad Placeholder -->
+        <div class="ad-container">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot" aria-label="Advertisement space"></div>
+        </div>
+
+        <article class="tool-docs">
+          <h2>How to Use GST Calculator</h2>
+          <ol>
+            <li>Enter the amount in INR.</li><li>Select the GST slab (5%, 12%, 18%, or 28%).</li><li>Choose Exclusive or Inclusive and Intra-State or Inter-State, then click Calculate GST.</li>
+          </ol>
+
+          <h2>Example Usage</h2>
+          <div class="example-box">₹1000 exclusive of 18% GST yields ₹180 GST (₹90 CGST + ₹90 SGST) and ₹1180 total.</div>
+
+          <h2>How It Works</h2>
+          <p>Uses standard Indian GST formulas: Exclusive adds rate%, Inclusive divides by (1 + rate/100).</p>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list" style="margin-top:12px;">
+            <details class="faq-item">
+              <summary>Is GST Calculator free to use?</summary>
+              <div class="faq-answer">Yes, GST Calculator is 100% free with no sign-up or usage limits.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Is my data private when using GST Calculator?</summary>
+              <div class="faq-answer">Yes. All processing happens locally in your web browser; no data is sent to external servers.</div>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <aside class="tool-sidebar">
+        <div class="sidebar-card">
+          <h3>Related Tools</h3>
+          <ul class="related-list">
+            <li><a href="emi-calculator.html">EMI Calculator</a></li><li><a href="discount-calculator.html">Discount Calculator</a></li><li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+          </ul>
+        </div>
+        <div class="ad-container" style="margin:0;">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot ad-slot-rectangle" aria-label="Sidebar advertisement space"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 ToolBoxPro. All rights reserved.</span>
+        <span><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tools/calculator-tools.js"></script>
+  <script src="../js/adsense.js"></script>
+</body>
+</html>

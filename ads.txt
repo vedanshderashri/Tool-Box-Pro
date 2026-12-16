@@ -1,0 +1,5 @@
+# ToolBoxPro ads.txt
+# Replace this file with the exact line provided by Google AdSense
+# after your account is approved.
+# Example format (do NOT use a fabricated publisher ID):
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

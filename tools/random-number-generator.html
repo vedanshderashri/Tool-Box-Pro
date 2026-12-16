@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Number Generator – Free Online Tool | ToolBoxPro</title>
+  <meta name="description" content="Generate random numbers within a custom range with optional duplicate prevention.">
+  <link rel="canonical" href="https://example.com/tools/random-number-generator.html">
+  <meta property="og:title" content="Random Number Generator | ToolBoxPro">
+  <meta property="og:description" content="Generate random numbers within a custom range with optional duplicate prevention.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body data-tool="random-number-generator">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">TB</span><span>ToolBoxPro</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools.html" class="active">All Tools</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> / <a href="../tools.html">Tools</a> / <span>Random Number Generator</span>
+        </nav>
+        <h1>Random Number Generator</h1>
+        <p>Generate one or more random numbers between a minimum and maximum value.</p>
+      </div>
+    </section>
+
+    <div class="container tool-layout">
+      <div class="tool-main">
+        <div class="tool-workspace">
+          <div class="form-row">
+      <div class="form-group"><label for="rnMin" class="form-label">Minimum</label><input type="number" id="rnMin" class="form-control" value="1"></div>
+      <div class="form-group"><label for="rnMax" class="form-label">Maximum</label><input type="number" id="rnMax" class="form-control" value="100"></div>
+      <div class="form-group"><label for="rnCount" class="form-label">Quantity</label><input type="number" id="rnCount" class="form-control" value="5" min="1" max="500"></div>
+    </div>
+    <div class="checkbox-group"><label class="checkbox-label"><input type="checkbox" id="rnUnique" checked> Avoid duplicates</label></div>
+    <button id="rnGenBtn" class="btn btn-primary" type="button">Generate Numbers</button>
+    <div class="form-group" style="margin-top:14px;"><label for="rnOutput" class="form-label">Result</label><textarea id="rnOutput" class="form-control mono" readonly></textarea></div>
+          <div id="toolAlert" class="alert" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- Below Tool Ad Placeholder -->
+        <div class="ad-container">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot" aria-label="Advertisement space"></div>
+        </div>
+
+        <article class="tool-docs">
+          <h2>How to Use Random Number Generator</h2>
+          <ol>
+            <li>Enter Minimum, Maximum, and Quantity.</li><li>Check Avoid duplicates if you need unique numbers.</li><li>Click Generate Numbers.</li>
+          </ol>
+
+          <h2>Example Usage</h2>
+          <div class="example-box">Min 1, Max 10, Quantity 3 with Avoid duplicates might output 7, 2, 9.</div>
+
+          <h2>How It Works</h2>
+          <p>Generates uniform random integers in [min, max] and uses a Set when unique values are requested.</p>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list" style="margin-top:12px;">
+            <details class="faq-item">
+              <summary>Is Random Number Generator free to use?</summary>
+              <div class="faq-answer">Yes, Random Number Generator is 100% free with no sign-up or usage limits.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Is my data private when using Random Number Generator?</summary>
+              <div class="faq-answer">Yes. All processing happens locally in your web browser; no data is sent to external servers.</div>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <aside class="tool-sidebar">
+        <div class="sidebar-card">
+          <h3>Related Tools</h3>
+          <ul class="related-list">
+            <li><a href="uuid-generator.html">UUID Generator</a></li><li><a href="password-generator.html">Password Generator</a></li><li><a href="stopwatch.html">Stopwatch</a></li>
+          </ul>
+        </div>
+        <div class="ad-container" style="margin:0;">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot ad-slot-rectangle" aria-label="Sidebar advertisement space"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 ToolBoxPro. All rights reserved.</span>
+        <span><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tools/productivity-tools.js"></script>
+  <script src="../js/adsense.js"></script>
+</body>
+</html>

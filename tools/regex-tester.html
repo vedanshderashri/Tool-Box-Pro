@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regex Tester – Free Online Tool | ToolBoxPro</title>
+  <meta name="description" content="Test regular expressions against sample text and view matches with error handling.">
+  <link rel="canonical" href="https://example.com/tools/regex-tester.html">
+  <meta property="og:title" content="Regex Tester | ToolBoxPro">
+  <meta property="og:description" content="Test regular expressions against sample text and view matches with error handling.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body data-tool="regex-tester">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">TB</span><span>ToolBoxPro</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools.html" class="active">All Tools</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> / <a href="../tools.html">Tools</a> / <span>Regex Tester</span>
+        </nav>
+        <h1>Regex Tester</h1>
+        <p>Test regular expression patterns against sample text and inspect matches.</p>
+      </div>
+    </section>
+
+    <div class="container tool-layout">
+      <div class="tool-main">
+        <div class="tool-workspace">
+          <div class="form-row">
+      <div class="form-group"><label for="rxPattern" class="form-label">Pattern</label><input type="text" id="rxPattern" class="form-control mono" placeholder="\b\w+@\w+\.\w+\b"></div>
+      <div class="form-group"><label for="rxFlags" class="form-label">Flags</label><input type="text" id="rxFlags" class="form-control mono" value="gi" placeholder="gi"></div>
+    </div>
+    <div class="form-group"><label for="rxText" class="form-label">Test String</label><textarea id="rxText" class="form-control mono" placeholder="Contact us at hello@example.com or support@example.org"></textarea></div>
+    <button id="rxTestBtn" class="btn btn-primary" type="button">Test Regex</button>
+    <div class="form-group" style="margin-top:14px;"><label for="rxMatches" class="form-label">Matches</label><textarea id="rxMatches" class="form-control mono" readonly></textarea></div>
+          <div id="toolAlert" class="alert" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- Below Tool Ad Placeholder -->
+        <div class="ad-container">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot" aria-label="Advertisement space"></div>
+        </div>
+
+        <article class="tool-docs">
+          <h2>How to Use Regex Tester</h2>
+          <ol>
+            <li>Enter your regex pattern and optional flags (e.g., g, i, m).</li><li>Paste your test string.</li><li>Click Test Regex to list all matches or view syntax errors.</li>
+          </ol>
+
+          <h2>Example Usage</h2>
+          <div class="example-box">Pattern \d+ on "Order 123 and 456" matches 123 and 456.</div>
+
+          <h2>How It Works</h2>
+          <p>Compiles the pattern with JavaScript RegExp inside a try/catch block so invalid patterns display helpful errors.</p>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list" style="margin-top:12px;">
+            <details class="faq-item">
+              <summary>Is Regex Tester free to use?</summary>
+              <div class="faq-answer">Yes, Regex Tester is 100% free with no sign-up or usage limits.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Is my data private when using Regex Tester?</summary>
+              <div class="faq-answer">Yes. All processing happens locally in your web browser; no data is sent to external servers.</div>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <aside class="tool-sidebar">
+        <div class="sidebar-card">
+          <h3>Related Tools</h3>
+          <ul class="related-list">
+            <li><a href="json-formatter.html">JSON Formatter</a></li><li><a href="remove-duplicate-lines.html">Remove Duplicate Lines</a></li><li><a href="word-frequency-counter.html">Word Frequency Counter</a></li>
+          </ul>
+        </div>
+        <div class="ad-container" style="margin:0;">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot ad-slot-rectangle" aria-label="Sidebar advertisement space"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 ToolBoxPro. All rights reserved.</span>
+        <span><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tools/developer-tools.js"></script>
+  <script src="../js/adsense.js"></script>
+</body>
+</html>
