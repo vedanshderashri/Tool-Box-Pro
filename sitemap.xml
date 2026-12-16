@@ -109,4 +109,8 @@
   <url><loc>http://ilovefreetools.in/tools/palindrome-checker.html</loc><priority>0.8</priority></url>
   <url><loc>http://ilovefreetools.in/tools/rot13-cipher.html</loc><priority>0.8</priority></url>
   <url><loc>http://ilovefreetools.in/tools/px-to-rem.html</loc><priority>0.8</priority></url>
+  <url><loc>http://ilovefreetools.in/tools/video-to-frame.html</loc><priority>0.8</priority></url>
+  <url><loc>http://ilovefreetools.in/tools/video-info.html</loc><priority>0.8</priority></url>
+  <url><loc>http://ilovefreetools.in/tools/video-mute.html</loc><priority>0.8</priority></url>
+  <url><loc>http://ilovefreetools.in/tools/video-speed-player.html</loc><priority>0.8</priority></url>
 </urlset>

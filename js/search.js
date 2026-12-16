@@ -117,7 +117,11 @@
     { name: 'Leap Year Checker', slug: 'leap-year-checker.html', category: 'Calculators', icon: 'LYR', desc: 'Check whether any year is a leap year.' },
     { name: 'Palindrome Checker', slug: 'palindrome-checker.html', category: 'Text Tools', icon: 'PAL', desc: 'Check if text reads the same backwards.' },
     { name: 'ROT13 Cipher', slug: 'rot13-cipher.html', category: 'Developer Tools', icon: 'R13', desc: 'Encode or decode text with ROT13.' },
-    { name: 'Px to Rem Converter', slug: 'px-to-rem.html', category: 'Developer Tools', icon: 'REM', desc: 'Convert CSS pixels to rem units.' }
+    { name: 'Px to Rem Converter', slug: 'px-to-rem.html', category: 'Developer Tools', icon: 'REM', desc: 'Convert CSS pixels to rem units.' },
+    { name: 'Video to Frame / Screenshot', slug: 'video-to-frame.html', category: 'Video Tools', icon: 'VID', desc: 'Capture PNG screenshots from any video.' },
+    { name: 'Video Metadata & Info', slug: 'video-info.html', category: 'Video Tools', icon: 'VID', desc: 'Inspect video resolution, duration, and size.' },
+    { name: 'Mute Video (Remove Audio)', slug: 'video-mute.html', category: 'Video Tools', icon: 'VID', desc: 'Strip audio and export a muted WebM video.' },
+    { name: 'Video Speed & Loop Player', slug: 'video-speed-player.html', category: 'Video Tools', icon: 'VID', desc: 'Play local videos at 0.25x to 4x speed.' }
   ];
 
   window.TOOLBOX_CATALOG = TOOLS;
