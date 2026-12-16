@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fuel Cost Calculator – Free Online Tool | ToolBoxPro</title>
+  <meta name="description" content="Calculate trip fuel needed and total fuel cost.">
+  <link rel="canonical" href="https://example.com/tools/fuel-cost-calculator.html">
+  <meta property="og:title" content="Fuel Cost Calculator | ToolBoxPro">
+  <meta property="og:description" content="Calculate trip fuel needed and total fuel cost.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body data-tool="fuel-cost-calculator">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">TB</span><span>ToolBoxPro</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools.html" class="active">All Tools</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> / <a href="../tools.html">Tools</a> / <span>Fuel Cost Calculator</span>
+        </nav>
+        <h1>Fuel Cost Calculator</h1>
+        <p>Estimate fuel required and trip cost.</p>
+      </div>
+    </section>
+
+    <div class="container tool-layout">
+      <div class="tool-main">
+        <div class="tool-workspace">
+          <div class="form-row"><div class="form-group"><label for="fcDist" class="form-label">Distance (km)</label><input type="number" id="fcDist" class="form-control" value="250"></div><div class="form-group"><label for="fcMil" class="form-label">Mileage (km/L)</label><input type="number" id="fcMil" class="form-control" value="18"></div><div class="form-group"><label for="fcPrice" class="form-label">Fuel Price / L</label><input type="number" id="fcPrice" class="form-control" value="100"></div></div><button id="fcBtn" class="btn btn-primary" type="button">Calculate</button><div class="stats-grid"><div class="stat-box"><div id="fcFuel" class="stat-value">—</div><div class="stat-label">Fuel Needed</div></div><div class="stat-box"><div id="fcCost" class="stat-value">—</div><div class="stat-label">Total Cost</div></div></div>
+          <div id="toolAlert" class="alert" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="ad-container">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot" aria-label="Advertisement space"></div>
+        </div>
+
+        <article class="tool-docs">
+          <h2>How to Use Fuel Cost Calculator</h2>
+          <ol><li>Enter distance, mileage, and fuel price.</li><li>Click Calculate.</li></ol>
+          <h2>How It Works</h2>
+          <p>Divides distance by mileage and multiplies by fuel price.</p>
+        </article>
+      </div>
+
+      <aside class="tool-sidebar">
+        <div class="sidebar-card">
+          <h3>Related Tools</h3>
+          <ul class="related-list"><li><a href="tip-calculator.html">Tip &amp; Bill Splitter</a></li></ul>
+        </div>
+        <div class="ad-container" style="margin:0;">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot ad-slot-rectangle" aria-label="Sidebar advertisement space"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 ToolBoxPro. All rights reserved.</span>
+        <span><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tools/more-tools.js"></script>
+  <script src="../js/adsense.js"></script>
+</body>
+</html>

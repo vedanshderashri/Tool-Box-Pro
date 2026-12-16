@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ohm's Law Calculator – Free Online Tool | ToolBoxPro</title>
+  <meta name="description" content="Calculate Voltage (V), Current (I), Resistance (R), and Power (P) using Ohm's Law.">
+  <link rel="canonical" href="https://example.com/tools/ohms-law-calculator.html">
+  <meta property="og:title" content="Ohm's Law Calculator | ToolBoxPro">
+  <meta property="og:description" content="Calculate Voltage (V), Current (I), Resistance (R), and Power (P) using Ohm's Law.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body data-tool="ohms-law-calculator">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">TB</span><span>ToolBoxPro</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools.html" class="active">All Tools</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> / <a href="../tools.html">Tools</a> / <span>Ohm's Law Calculator</span>
+        </nav>
+        <h1>Ohm's Law Calculator</h1>
+        <p>Enter any two values (Voltage, Current, or Resistance) to solve the rest.</p>
+      </div>
+    </section>
+
+    <div class="container tool-layout">
+      <div class="tool-main">
+        <div class="tool-workspace">
+          <div class="form-row"><div class="form-group"><label for="ohmV" class="form-label">Voltage (V)</label><input type="number" id="ohmV" class="form-control" placeholder="12" step="any"></div><div class="form-group"><label for="ohmI" class="form-label">Current (A)</label><input type="number" id="ohmI" class="form-control" placeholder="2" step="any"></div><div class="form-group"><label for="ohmR" class="form-label">Resistance (Ω)</label><input type="number" id="ohmR" class="form-control" placeholder="Leave blank" step="any"></div></div>
+    <button id="ohmBtn" class="btn btn-primary" type="button">Calculate</button>
+    <div class="stats-grid"><div class="stat-box"><div id="ohmResV" class="stat-value" style="font-size:1.1rem;">—</div><div class="stat-label">Voltage</div></div><div class="stat-box"><div id="ohmResI" class="stat-value" style="font-size:1.1rem;">—</div><div class="stat-label">Current</div></div><div class="stat-box"><div id="ohmResR" class="stat-value" style="font-size:1.1rem;">—</div><div class="stat-label">Resistance</div></div><div class="stat-box"><div id="ohmResP" class="stat-value" style="font-size:1.1rem;">—</div><div class="stat-label">Power</div></div></div>
+          <div id="toolAlert" class="alert" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="ad-container">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot" aria-label="Advertisement space"></div>
+        </div>
+
+        <article class="tool-docs">
+          <h2>How to Use Ohm's Law Calculator</h2>
+          <ol><li>Enter any two of Voltage, Current, or Resistance.</li><li>Click Calculate.</li></ol>
+          <h2>Example Usage</h2>
+          <div class="example-box">V = 12 V and I = 2 A yields R = 6.000 Ω and P = 24.000 W.</div>
+          <h2>How It Works</h2>
+          <p>Applies V = I × R and P = V × I.</p>
+        </article>
+      </div>
+
+      <aside class="tool-sidebar">
+        <div class="sidebar-card">
+          <h3>Related Tools</h3>
+          <ul class="related-list"><li><a href="kinematics-calculator.html">Kinematics Calculator</a></li><li><a href="unit-converter.html">Unit Converter</a></li></ul>
+        </div>
+        <div class="ad-container" style="margin:0;">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot ad-slot-rectangle" aria-label="Sidebar advertisement space"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 ToolBoxPro. All rights reserved.</span>
+        <span><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tools/science-tools.js"></script>
+  <script src="../js/adsense.js"></script>
+</body>
+</html>

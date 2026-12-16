@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortgage Calculator – Free Online Tool | ToolBoxPro</title>
+  <meta name="description" content="Calculate monthly mortgage payment and loan principal.">
+  <link rel="canonical" href="https://example.com/tools/mortgage-calculator.html">
+  <meta property="og:title" content="Mortgage Calculator | ToolBoxPro">
+  <meta property="og:description" content="Calculate monthly mortgage payment and loan principal.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body data-tool="mortgage-calculator">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon">TB</span><span>ToolBoxPro</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools.html" class="active">All Tools</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> / <a href="../tools.html">Tools</a> / <span>Mortgage Calculator</span>
+        </nav>
+        <h1>Mortgage Calculator</h1>
+        <p>Estimate monthly mortgage payments after down payment.</p>
+      </div>
+    </section>
+
+    <div class="container tool-layout">
+      <div class="tool-main">
+        <div class="tool-workspace">
+          <div class="form-row"><div class="form-group"><label for="mgPrice" class="form-label">Home Price</label><input type="number" id="mgPrice" class="form-control" value="300000"></div><div class="form-group"><label for="mgDown" class="form-label">Down Payment</label><input type="number" id="mgDown" class="form-control" value="60000"></div><div class="form-group"><label for="mgRate" class="form-label">Rate (%)</label><input type="number" id="mgRate" class="form-control" value="6.5" step="0.1"></div><div class="form-group"><label for="mgYears" class="form-label">Years</label><input type="number" id="mgYears" class="form-control" value="30"></div></div><button id="mgBtn" class="btn btn-primary" type="button">Calculate</button><div class="stats-grid"><div class="stat-box"><div id="mgMonthly" class="stat-value">—</div><div class="stat-label">Monthly Payment</div></div><div class="stat-box"><div id="mgLoan" class="stat-value">—</div><div class="stat-label">Loan Principal</div></div></div>
+          <div id="toolAlert" class="alert" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="ad-container">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot" aria-label="Advertisement space"></div>
+        </div>
+
+        <article class="tool-docs">
+          <h2>How to Use Mortgage Calculator</h2>
+          <ol><li>Enter home price, down payment, rate, and years.</li><li>Click Calculate.</li></ol>
+          <h2>How It Works</h2>
+          <p>Applies standard fixed-rate mortgage amortization.</p>
+        </article>
+      </div>
+
+      <aside class="tool-sidebar">
+        <div class="sidebar-card">
+          <h3>Related Tools</h3>
+          <ul class="related-list"><li><a href="emi-calculator.html">EMI Calculator</a></li></ul>
+        </div>
+        <div class="ad-container" style="margin:0;">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-slot ad-slot-rectangle" aria-label="Sidebar advertisement space"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 ToolBoxPro. All rights reserved.</span>
+        <span><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tools/more-batch-tools.js"></script>
+  <script src="../js/adsense.js"></script>
+</body>
+</html>
